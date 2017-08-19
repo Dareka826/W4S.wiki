@@ -1,5 +1,5 @@
 # W4S GL
-W4S GL (w4sGL, Weed 4 Spacer Graphic Library) - 16 bit graphic library written in NASM, created for this project (but if you want to use this library, you can because it's under GNU GPL). So far, it contains 4 functions (`drawPixel`, `drawRectangle`, `setupVideoMode`, `setupVesa`) and it's in 'Experimental Status' (what means it's in 'w4s-experimental' branch). 
+W4S GL (w4sGL, Weed 4 Spacer Graphic Library) - 16 bit graphic library written in NASM. So far, it contains 4 functions (`drawPixel`, `drawRectangle`, `setupVideoMode`, `setupVesa`) and it's in 'Experimental Status' (what means it's in 'w4s-experimental' branch). 
 ## setupVideoMode
 ### Description
 Just sets up video mode using `int 10h`, `ah=0h` BIOS interupt.
