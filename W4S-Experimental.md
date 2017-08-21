@@ -4,9 +4,10 @@ W4S is branch that contains:
 * unfinished
 * untested
 * not working
+
 features (like w4sGL).
 
-It's goal is to keep code clean from unwanted half-finished and untested features. 
+It's goal is to keep code of `master` branch clean from unwanted half-finished and untested features. 
 ## Projects
 [W4S GL](https://github.com/MB2017/W4S/wiki/W4S-Graphic-Library)
 ## Check it out
