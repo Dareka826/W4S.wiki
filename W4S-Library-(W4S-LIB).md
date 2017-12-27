@@ -20,7 +20,7 @@ buffer: times 32 db 0
 pusha
 mov ax, 0x9b2
 mov bx, buffer
-mov cx, 1
+mov cx, 2
 xor dx, dx
 call itoa_16
 popa
